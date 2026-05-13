@@ -1,10 +1,12 @@
+.beads/
+.data/
+.everywhere-esbuild-out/
+.idea/
 .npmrc
-node_modules/
-dist/
+.worktrees/
 cli/lib/
 cli/node_modules/
 cli/oclif.manifest.json
-.data/
+dist/
 everywhere/.config.json
-.everywhere-esbuild-out/
-.worktrees/
+node_modules/
